@@ -98,6 +98,28 @@ const developer = {
 
 ---
 
+## Store
+
+<div align="center">
+
+<a href="https://minecraft.vu/?code=DRK10">
+<img src="https://img.shields.io/badge/Minecraft.VU-FF1493?style=for-the-badge&logo=minecraft&logoColor=white">
+</a>
+
+<br><br>
+
+<a href="https://discord.gg/minee">
+<img src="https://img.shields.io/badge/Store%20Discord-181717?style=for-the-badge&logo=discord&logoColor=FF1493">
+</a>
+
+<br>
+
+**Use code `DRK10`**
+
+</div>
+
+---
+
 ## Contact
 
 <div align="center">
