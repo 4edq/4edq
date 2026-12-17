@@ -47,9 +47,11 @@ const developer = {
 ![Python](https://img.shields.io/badge/Python-FF69B4?style=for-the-badge&logo=python&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-8B005D?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-FF1493?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/CSharp-C71585?style=for-the-badge&logo=csharp&logoColor=white)
+![C%23](https://img.shields.io/badge/C%23-C71585?style=for-the-badge&logo=csharp&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-242424?style=for-the-badge&logo=rust&logoColor=FF69B4)
 ![PHP](https://img.shields.io/badge/PHP-8B005D?style=for-the-badge&logo=php&logoColor=white)
+![Go](https://img.shields.io/badge/Go-FF1493?style=for-the-badge&logo=go&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-C71585?style=for-the-badge&logo=lua&logoColor=white)
 
 **Web Development**
 
@@ -57,7 +59,7 @@ const developer = {
 ![CSS3](https://img.shields.io/badge/CSS3-C71585?style=for-the-badge&logo=css3&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-242424?style=for-the-badge&logo=nodedotjs&logoColor=FF69B4)
 
-**Tools**
+**Tools & Environment**
 
 ![Git](https://img.shields.io/badge/Git-FF1493?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=FF69B4)
